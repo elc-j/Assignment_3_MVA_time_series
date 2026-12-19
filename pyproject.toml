@@ -1,0 +1,17 @@
+[project]
+name = "assignment-3-ml-for-ts-mva"
+version = "0.1.0"
+description = "Décodage DTMF et ondelettes sur graphes"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "ipykernel>=6.29",
+    "jupyterlab>=4.3",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2,<3",
+    "ruptures>=1.1.9",
+    "scipy>=1.14",
+]
+
+[tool.uv]
+package = false
